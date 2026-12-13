@@ -21,10 +21,5 @@
   "documentationUrl": "https://subino.com.au/claude",
   "supportUrl": "https://subino.com.au/claude#support",
   "privacyPolicyUrl": "https://subino.com.au/privacy",
-  "network": {
-    "hosts": [
-      "app.subino.com.au"
-    ]
-  },
   "icon": "./.claude-plugin/icon.png"
 }
