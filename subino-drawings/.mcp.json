@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "subino-drawings": {
+      "command": "${LOCALAPPDATA}/Subino Drawings/subino-drawings.exe",
+      "args": ["--mcp-stdio"]
+    }
+  }
+}

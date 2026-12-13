@@ -1,0 +1,30 @@
+{
+  "name": "subino",
+  "displayName": "Subino",
+  "version": "0.1.0",
+  "description": "Run your subcontracting business from Claude: job reports, over-budget checks, estimates from your own templates, schedules, client update drafts and email follow-ups, all in your Subino account.",
+  "author": {
+    "name": "Subino Pty Ltd",
+    "email": "support@subino.com.au",
+    "url": "https://subino.com.au"
+  },
+  "homepage": "https://subino.com.au/claude",
+  "license": "MIT",
+  "keywords": [
+    "construction",
+    "subcontractor",
+    "estimating",
+    "job management",
+    "cladding",
+    "facade"
+  ],
+  "documentationUrl": "https://subino.com.au/claude",
+  "supportUrl": "https://subino.com.au/claude#support",
+  "privacyPolicyUrl": "https://subino.com.au/privacy",
+  "network": {
+    "hosts": [
+      "app.subino.com.au"
+    ]
+  },
+  "icon": "./.claude-plugin/icon.png"
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "subino": {
+      "type": "http",
+      "url": "https://app.subino.com.au/mcp"
+    }
+  }
+}

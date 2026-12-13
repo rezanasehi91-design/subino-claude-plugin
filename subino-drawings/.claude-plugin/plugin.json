@@ -1,0 +1,30 @@
+{
+  "name": "subino-drawings",
+  "displayName": "Subino Drawings",
+  "version": "0.1.0",
+  "description": "Windows only, beta. Let Claude read your job drawings in the Subino Drawings app and draft a finish code's takeoff and markups for your estimator to check.",
+  "author": {
+    "name": "Subino Pty Ltd",
+    "email": "support@subino.com.au",
+    "url": "https://subino.com.au"
+  },
+  "homepage": "https://subino.com.au/claude",
+  "license": "MIT",
+  "keywords": [
+    "construction",
+    "drawings",
+    "takeoff",
+    "estimating",
+    "cladding",
+    "windows"
+  ],
+  "documentationUrl": "https://subino.com.au/claude",
+  "supportUrl": "https://subino.com.au/claude#support",
+  "privacyPolicyUrl": "https://subino.com.au/privacy",
+  "network": {
+    "hosts": [
+      "127.0.0.1"
+    ]
+  },
+  "icon": "./.claude-plugin/icon.png"
+}

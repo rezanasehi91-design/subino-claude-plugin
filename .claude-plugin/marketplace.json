@@ -1,0 +1,20 @@
+{
+  "name": "subino-plugins",
+  "description": "Subino's plugins for Claude: run your subcontracting jobs, estimates and schedules from Claude, and work on drawings with Subino Drawings.",
+  "owner": {
+    "name": "Subino Pty Ltd",
+    "email": "support@subino.com.au"
+  },
+  "plugins": [
+    {
+      "name": "subino",
+      "source": "./subino",
+      "description": "Jobs, budgets, estimates, schedules and client updates in Subino, from Claude. Works in claude.ai, Claude Desktop, Cowork and Claude Code."
+    },
+    {
+      "name": "subino-drawings",
+      "source": "./subino-drawings",
+      "description": "Windows only, beta: price a finish code and mark up drawings in the Subino Drawings app on your computer."
+    }
+  ]
+}
